@@ -32,9 +32,9 @@ I work on agentic AI products for legal tech (eDiscovery), after about nine year
 ### Currently learning
 
 Evals and observability for AI agents, and deeper Python and ML, working through
-[30 Days of Python](https://github.com/nelsonsvarghese-ctrl/30-Days-Of-Python),
-[ML for Beginners](https://github.com/nelsonsvarghese-ctrl/ML-For-Beginners) and
-[Generative AI for Beginners](https://github.com/nelsonsvarghese-ctrl/generative-ai-for-beginners).
+[30 Days of Python](https://github.com/Asabeneh/30-Days-Of-Python),
+[ML for Beginners](https://github.com/microsoft/ML-For-Beginners) and
+[Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners).
 
 ---
 
